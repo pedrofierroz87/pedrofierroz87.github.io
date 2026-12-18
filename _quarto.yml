@@ -9,7 +9,7 @@ project:
 website:
   title: "Pedro Fierro"
   site-url: https://pedrofierroz87.github.io/
-  description: "Pedro Fierro — Professor of Public Policy and Leadership, Universidad Adolfo Ibáñez. Political geography, digital life and territorial inequalities."
+  description: "Pedro Fierro — Assistant Professor of Public Policy and Leadership, Universidad Adolfo Ibáñez. Political geography, digital life and territorial inequalities."
   image: images/profile.jpg
   favicon: images/favicon.png
   back-to-top-navigation: true

@@ -29,6 +29,9 @@ website:
       - icon: megaphone
         text: Media
         href: media.qmd
+      - icon: bar-chart
+        text: ECV
+        href: files/ecv/index.html
       - icon: file-person
         text: CV
         href: cv.qmd

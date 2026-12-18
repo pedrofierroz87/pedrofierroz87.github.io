@@ -1,0 +1,21 @@
+```{=html}
+<div class="pub-list">
+<% let lastYear = null; const showYears = true; %>
+<% for (const item of items) { %>
+  <% if (item.year !== lastYear && showYears) { lastYear = item.year; %>
+    <h2 class="pub-year anchored"><%= item.year %></h2>
+  <% } %>
+  <div class="pub" <%= metadataAttrs(item) %>>
+    <div class="pub-title"><%= item.title %></div>
+    <div class="pub-authors"><%= item.authors %> (<%= item.year %>).</div>
+    <div><span class="pub-venue"><%= item.venue %></span><% if (item.details) { %>, <%= item.details %><% } %>.</div>
+    <div class="pub-links">
+      <% if (item.oa) { %><span class="badge-oa">Open Access</span><% } %>
+      <% if (item.pdf) { %><a class="pdf" href="<%- item.pdf %>" download>PDF</a><% } %>
+      <% if (item.doi) { %><a href="https://doi.org/<%- item.doi %>" target="_blank" rel="noopener">DOI</a><% } %>
+      <% if (item.url) { %><a href="<%- item.url %>" target="_blank" rel="noopener">Journal page</a><% } %>
+    </div>
+  </div>
+<% } %>
+</div>
+```

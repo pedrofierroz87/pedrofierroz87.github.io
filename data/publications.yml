@@ -1,0 +1,91 @@
+# Peer-reviewed publications — newest first. To add one, copy a block and edit it.
+# pdf: only for open-access papers (file goes in files/papers/).
+- title: "Voting Red Again: How Social Capital and Local Change Drove the Trump Swing"
+  authors: "Fierro, P., Rodríguez-Pose, A., Rowe, F. & Helsper, E. J."
+  year: 2026
+  venue: "Journal of Regional Science"
+  details: "66, 1242–1264"
+  doi: "10.1111/jors.70071"
+  pdf: files/papers/fierro-etal-2026-jors.pdf
+  oa: true
+- title: "Place matters for the poor: Digitisation and spatial inequality in Chile"
+  authors: "Fierro, P., Helsper, E. J., Correa, T. & Dodel, M."
+  year: 2026
+  venue: "Telecommunications Policy"
+  details: "50, 103188"
+  doi: "10.1016/j.telpol.2026.103188"
+  pdf: files/papers/fierro-etal-2026-telpol.pdf
+  oa: true
+- title: "The effects of marginalisation in areas of high political centralisation"
+  authors: "Fierro, P., Rivera, S. & Brieba, D."
+  year: 2026
+  venue: "Territory, Politics, Governance"
+  details: "14(1), 42–65"
+  doi: "10.1080/21622671.2024.2435888"
+- title: "Feeling the Split: Territorial Divide and Political Emotions in the Chilean Constituent Processes (2022–2023)"
+  authors: "Fierro, P."
+  year: 2025
+  venue: "Environment and Planning C: Politics and Space"
+  doi: "10.1177/23996544251349295"
+- title: "Democracy, Deliberation, and Media: The Role of Incidental Exposure and News Consumption"
+  authors: "Scherman, A., Fierro, P. & Shan, Y."
+  year: 2025
+  venue: "Media and Communication"
+  details: "13, 9959"
+  doi: "10.17645/mac.9959"
+  pdf: files/papers/scherman-etal-2025-mac.pdf
+  oa: true
+- title: "How different patterns of online participation reflect internal, external, and online efficacy: the case of Chile"
+  authors: "Rivera, S., Fierro, P., Santos, M., Tagle, F. & Navia, P."
+  year: 2025
+  venue: "Information, Communication & Society"
+  doi: "10.1080/1369118X.2025.2452285"
+- title: "Geographies of Discontent: Measuring and Understanding the Feeling of Abandonment in the Chilean Region of Valparaíso (2019–2021)"
+  authors: "Fierro, P., Aravena-González, I., Aroca, P. & Rowe, F."
+  year: 2024
+  venue: "Cambridge Journal of Regions, Economy and Society"
+  doi: "10.1093/cjres/rsae004"
+- title: "Distribución de fondos e incentivos a la fragmentación territorial: el caso del FNDR en Chile"
+  authors: "Aroca, P., Mundt, E. & Fierro, P."
+  year: 2024
+  venue: "EURE – Revista Latinoamericana de Estudios Urbano Regionales"
+  details: "50(151), 1–23"
+  url: "https://www.eure.cl/index.php/eure/article/view/4942"
+  pdf: files/papers/aroca-etal-2024-eure.pdf
+  oa: true
+- title: "The center-periphery cleavage and online political efficacy (OPE): Territorial and democratic divide in Chile, 2018–2020"
+  authors: "Fierro, P., Aroca, P. & Navia, P."
+  year: 2023
+  venue: "New Media & Society"
+  details: "25(6)"
+  doi: "10.1177/14614448211019303"
+- title: "Political Disaffection in the Digital Age: The Use of Social Media and the Gap in Internal and External Efficacy"
+  authors: "Fierro, P., Aroca, P. & Navia, P."
+  year: 2023
+  venue: "Social Science Computer Review"
+  details: "41(5)"
+  doi: "10.1177/08944393221087940"
+- title: "How people access the internet and the democratic divide: Evidence from the Chilean region of Valparaíso 2017, 2018 and 2019"
+  authors: "Fierro, P., Aroca, P. & Navia, P."
+  year: 2020
+  venue: "Technology in Society"
+  details: "63, 101432"
+  doi: "10.1016/j.techsoc.2020.101432"
+- title: "Measuring Political Attitudes in New Democracies: The Case of Chile"
+  authors: "Fierro, P. & Guerrero-Solé, F."
+  year: 2018
+  venue: "Communication & Society"
+  details: "31(3), 93–109"
+  doi: "10.15581/003.31.3.93-109"
+- title: "Aproximaciones teóricas sobre el rol de la publicidad electoral en contextos de malestar"
+  authors: "Fierro, P. & Azurmendi, A."
+  year: 2017
+  venue: "Revista de Comunicación"
+  details: "16(2), 88–107"
+  doi: "10.26441/RC16.2-2017-A4"
+- title: "Political Campaigns and Public Disaffection: An Approach from Chile to the Effects of Electoral Activities in the Democratic Process"
+  authors: "López-Hermida, A. & Fierro, P."
+  year: 2016
+  venue: "Palabra Clave"
+  details: "19(2), 365–397"
+  doi: "10.5294/pacla.2016.19.2.2"

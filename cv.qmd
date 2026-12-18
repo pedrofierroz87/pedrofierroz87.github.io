@@ -1,0 +1,11 @@
+---
+title: "Curriculum Vitae"
+---
+
+[{{< fa solid download >}} Download CV (PDF)](files/PedroFierro_CV.pdf){.btn .btn-primary download=""}
+
+```{=html}
+<object data="files/PedroFierro_CV.pdf" type="application/pdf" width="100%" style="height:85vh; margin-top:1rem; border:1px solid #e5e7eb;">
+  <p>Your browser cannot display the PDF. <a href="files/PedroFierro_CV.pdf">Download it here</a>.</p>
+</object>
+```

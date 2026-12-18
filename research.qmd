@@ -1,0 +1,37 @@
+---
+title: "Research"
+description: "Peer-reviewed articles, work in progress and policy reports. Open-access papers can be downloaded directly."
+listing:
+  - id: pubs
+    contents: data/publications.yml
+    template: _templates/publications.ejs
+    sort: false
+---
+
+My research examines political geography, digital life and the democratic consequences of territorial inequalities. Full lists are also on [Google Scholar](https://scholar.google.com/citations?user=RrzlOTIAAAAJ&hl=es) and [ORCID](https://orcid.org/0000-0002-8910-9461).
+
+# Peer-reviewed articles
+
+:::{#pubs}
+:::
+
+# Work in progress
+
+- Fierro, P., Aroca, P. & Sánchez, F. *Measuring Frustration and Resentment in Politics* (under review).
+- Fierro, P., Ramírez, C., Scherman, A. & Rivera, S. *Campaign Communication and Political Efficacy* (under review).
+- Covarrubias, N., Navia, P. & Fierro, P. *Institutional trust and online political participation* (under review).
+- Aroca, P. & Fierro, P. *Identifying gatekeepers in the allocation of public funds: a spatial econometric analysis* (under review).
+
+# Policy papers and reports (selected)
+
+- Duarte, M. et al. (2025). *Chile desde sus regiones: Propuestas para avanzar hacia una descentralización responsable*. Fundación P!ensa.
+- Fierro, P. (2023). *Marginados en la era digital*. Fundación P!ensa.
+- Walker, I. et al. (2021). *La descentralización después de la pandemia: nuevos desafíos*. Pontificia Universidad Católica de Valparaíso.
+- Fierro, P. (2020). *Nueve medidas esenciales para modernizar las campañas electorales y fomentar la afección política*. Fundación P!ensa.
+- Walker, I. et al. (2020). *Desafíos y oportunidades para una descentralización efectiva*. Pontificia Universidad Católica de Valparaíso.
+- Duarte, M. & Fierro, P. (2019). *¿Cuál es el norte? Una hoja de ruta para la descentralización efectiva de Chile*. Fundación P!ensa.
+
+# Grants
+
+- **FONDECYT Regular 1231927** (ANID, 2023–2026). *Subnational Expenditure and its Impact on Political Attitudes*. Co-researcher.
+- **Becas Chile Postdoctoral Fellowship 74240036** (ANID, 2024–2026). London School of Economics and Political Science.

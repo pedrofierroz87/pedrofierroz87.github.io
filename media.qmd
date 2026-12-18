@@ -1,0 +1,32 @@
+---
+title: "Media"
+description: "Opinion columns, interviews and public talks."
+---
+
+I regularly contribute to public debate through opinion columns (CNN Chile, Diario Financiero, The Clinic, La Segunda, La Tercera, among others), interviews and analysis.
+
+## Opinion columns — La Tercera
+
+::: {.column-list}
+- [Lo que esconde el promedio](https://www.latercera.com/opinion/noticia/lo-que-esconde-el-promedio/)
+- [Cuidado con el plan](https://www.latercera.com/opinion/noticia/cuidado-con-el-plan/)
+- [La resaca del optimismo](https://www.latercera.com/opinion/noticia/la-resaca-del-optimismo/)
+- [La bola mágica](https://www.latercera.com/opinion/noticia/la-bola-magica/)
+- [Prefirieron el poder](https://www.latercera.com/opinion/noticia/prefirieron-el-poder/)
+- [El riesgo de un gran rediseño](https://www.latercera.com/opinion/noticia/el-riesgo-de-un-gran-rediseno/)
+- [Al vandalismo se le gana con los vándalos](https://www.latercera.com/opinion/noticia/al-vandalismo-se-le-gana-con-los-vandalos/)
+- [¿Qué quiere el progresismo?](https://www.latercera.com/opinion/noticia/que-quiere-el-progresismo/)
+- [El fin de la comunicación de gobierno](https://www.latercera.com/opinion/noticia/el-fin-de-la-comunicacion-de-gobierno/)
+:::
+
+## Interviews and talks
+
+::: {.video-grid}
+{{< video https://www.youtube.com/watch?v=9iCsRjQMgf8 start="731" >}}
+
+{{< video https://www.youtube.com/watch?v=HoEChIX7j8A >}}
+
+{{< video https://www.youtube.com/watch?v=SRjvmK-N_H4 >}}
+
+{{< video https://www.youtube.com/watch?v=P-4GEJAMavw start="36" >}}
+:::

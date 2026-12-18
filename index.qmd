@@ -1,0 +1,43 @@
+---
+title: "Pedro Fierro"
+subtitle: "Professor of Public Policy and Leadership · Universidad Adolfo Ibáñez"
+pagetitle: "Pedro Fierro"
+image: images/profile-square.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+  id: hero
+listing:
+  - id: recent-pubs
+    contents: data/publications.yml
+    template: _templates/publications-recent.ejs
+    sort: false
+    max-items: 4
+---
+
+:::{#hero}
+
+::: {.profile-links}
+[{{< fa brands orcid >}} ORCID](https://orcid.org/0000-0002-8910-9461)
+[{{< fa solid graduation-cap >}} Google Scholar](https://scholar.google.com/citations?user=RrzlOTIAAAAJ&hl=es)
+[{{< fa brands researchgate >}} ResearchGate](https://www.researchgate.net/profile/Pedro-Fierro-2)
+[{{< fa brands linkedin >}} LinkedIn](https://www.linkedin.com/in/pedro-fierro-20941146/)
+[{{< fa solid envelope >}} Email](mailto:pedro.fierro@uai.cl)
+[{{< fa solid file-pdf >}} CV](files/PedroFierro_CV.pdf)
+:::
+
+Pedro Fierro is Professor of Public Policy and Leadership at the School of Government and the Business School of [Universidad Adolfo Ibáñez](https://www.uai.cl/), where he also serves as Director of the Centre for Interdisciplinary Leadership (CIL UAI). He is an adjunct researcher at the Millennium Nucleus for the Study of Politics, Public Opinion, and Media in Chile (MEPOP) and a researcher at Fundación P!ensa, where he leads the public opinion area.
+
+His work examines **political geography, digital life, and the democratic consequences of territorial inequalities**, with particular attention to their implications for public policy design and the exercise of leadership in contexts of social and political fragmentation. He has published in journals including the *Cambridge Journal of Regions, Economy and Society*, *New Media & Society*, *Territory, Politics, Governance* and *Information, Communication & Society*. He is co-author of [*Abandoned Places in the Digital Era*](books.qmd) (Springer Nature), subsequently translated into German by Springer Gabler.
+
+He has been a Miguel-Dols Fellow at the London School of Economics and Political Science (LSE) and a visiting researcher at Universitat Pompeu Fabra. He holds degrees in Social Sciences and Legal Sciences from Universidad Adolfo Ibáñez, completed his Master's and PhD at the Universidad de Navarra, and his postdoctoral fellowship at the LSE.
+
+:::
+
+## Recent publications
+
+:::{#recent-pubs}
+:::
+
+[All publications →](research.qmd)

@@ -1,0 +1,53 @@
+---
+title: "Books & chapters"
+---
+
+::: {.book}
+![](images/covers/la-empresa-politica.png){fig-alt="Cover of La empresa política"}
+
+::: {.book-body}
+### La empresa política: Poder, legitimidad y reputación en el mundo de los negocios
+
+Fierro, P. (2026). Santiago, Chile. ISBN 978-956-03-0735-4 (digital).
+
+Un libro sobre poder, legitimidad y reputación en el mundo de los negocios, en la intersección entre empresa, liderazgo y opinión pública.
+
+::: {.pub-links}
+[Open Access]{.badge-oa} [Descargar PDF](files/books/fierro-2026-la-empresa-politica.pdf){.pdf download=""} [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es)
+:::
+:::
+:::
+
+::: {.book}
+![](images/covers/abandoned-places.png){fig-alt="Cover of Abandoned Places in the Digital Era"}
+
+::: {.book-body}
+### Abandoned Places in the Digital Era: Spatial Roots of Disaffection and the Internet's Role in Inclusion
+
+Fierro, P., Aroca, P. & Navia, P. (2025). *SpringerBriefs in Regional Science*. Springer Nature.
+
+German translation: *Verlassene Orte im digitalen Zeitalter. Räumliche Wurzeln der Unzufriedenheit und die Rolle des Internets bei der Inklusion* (Springer Gabler, 2025).
+
+::: {.pub-links}
+[DOI](https://doi.org/10.1007/978-3-031-81873-8)
+:::
+:::
+:::
+
+::: {.book}
+![](images/covers/csc.png){fig-alt="Cover of Computational Social Science of Social Cohesion and Polarization"}
+
+::: {.book-body}
+### Political Elites and Polarization: Understanding Political Discourse in the European Parliament During Turbulent Times
+
+Brockmann, H., Drews, W., Fierro, P., Frese, J. & Triana, D. (2026). In M. A. Keijzer, J. Lorenz & M. Bojanowski (Eds.), *Computational Social Science of Social Cohesion and Polarization* (Chapter 6). Springer Nature. Authors contributed equally and are listed alphabetically.
+
+::: {.pub-links}
+[Open Access]{.badge-oa} [Chapter PDF](files/books/brockmann-etal-2026-political-elites-polarization.pdf){.pdf download=""} [Full book (DOI)](https://doi.org/10.1007/978-3-032-01373-6)
+:::
+:::
+:::
+
+## Other books
+
+- Aroca, P. et al. (2021). *Descentralización: un camino necesario para un Chile más inclusivo*. Ediciones Universitarias de Valparaíso, Pontificia Universidad Católica de Valparaíso.

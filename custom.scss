@@ -1,0 +1,13 @@
+/*-- scss:defaults --*/
+$web-font-path: false;  // use local Open Sans, no Google Fonts
+$font-family-sans-serif: "Open Sans", -apple-system, "Segoe UI", Roboto, sans-serif;
+$primary: #1f3a5f;
+$link-color: #1f5f8b;
+$navbar-bg: #ffffff;
+$navbar-fg: #1f3a5f;
+$navbar-hl: #c0392b;
+$footer-bg: #ffffff;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid #e5e7eb; }
+h1, h2, h3 { color: $primary; }
